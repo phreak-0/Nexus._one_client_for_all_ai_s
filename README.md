@@ -49,7 +49,8 @@ Desktop version:
 
 <img width="900" height="740" alt="captura_20261201_101015" src="https://github.com/user-attachments/assets/0cf66654-c11e-4c3b-9ea2-42f49f2552a2" />
 
-<img width="900" height="740" alt="captura_20261201_101001" src="https://github.com/user-attachments/assets/4e57997e-0cc6-4d65-9171-1ad3d441ddb5" />
+<img width="910" height="745" alt="image" src="https://github.com/user-attachments/assets/1b0e0711-d92e-4975-84a0-77fb1fb00bdc" />
+
 
 Mobile version:
 
