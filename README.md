@@ -1,4 +1,4 @@
-# Nexus.-One-client-for-all-ai-s
+# Nexus.
 **One chat for ChatGPT, Claude and Gemini.** Nexus picks the right AI for each message, fails over to the next one when a limit is hit, and keeps one shared history. It runs on **Linux, Windows and Android**, with a Material-3 dark desktop UI and an Apple-style mobile app.
 > Nexus is an independent project. It is not affiliated with or endorsed by OpenAI, Anthropic, Google or Puter.
 
