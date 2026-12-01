@@ -64,3 +64,4 @@ Mobile version:
 
 
 
+MIT License
